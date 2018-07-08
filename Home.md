@@ -20,5 +20,9 @@ Recurring Payments
 Recurring Income
 Future Balance (with Date)
 Bill Payment reminders
-
+Saving Goals
+Spending Limit
+Wishlist - Set-aside connect to amazon/vendors for specific items.
+categories/sub-categories ?
+Some notification
 
